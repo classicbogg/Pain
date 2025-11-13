@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub – портал студента</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+    <header class="header">
+<div class="logo">PainHub</div>
+        <div class="header-right">
+<span class="header-text">Портал для мучеников университета</span>
+
+            <button class="btn-primary">Войти</button>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="#" class="nav-link">Главная</a>
+        <a href="#" class="nav-link">Новости</a>
+        <a href="#" class="nav-link">Расписание</a>
+        <a href="#" class="nav-link">Курсы</a>
+        <a href="#" class="nav-link">Контакты</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+         <h1>Добро пожаловать в Мир Боли</h1>
+            <p>
+             Здесь студенты узнают, какие дедлайны они снова пропустили,
+            какое расписание сломалось на этой неделе и
+            сколько нервных клеток осталось после сессии.
+            </p>
+            <button class="btn-secondary">Узнать больше</button>
+        </div>
+        <div class="hero-image">
+            <img src="sielom.jpg" alt="картинка">
+            <p>Святой знак СИЭУиП</p>
+        </div>
+    </section>
+    <section class="cards">
+        <article class="card">
+            <h2>Новости</h2>
+            <p>Актуальная информация об олимпиадах, конференциях и мероприятиях университета.</p>
+            <a href="#" class="card-link">Перейти к новостям</a>
+        </article>
+        <article class="card">
+            <h2>Личный кабинет</h2>
+            <p>Успеваемость, задолженности, индивидуальный план обучения и личные сообщения.</p>
+            <a href="#" class="card-link">Открыть кабинет</a>
+        </article>
+        <article class="card">
+            <h2>Ресурсы</h2>
+            <p>Методички, презентации, записи лекций и полезные ссылки по дисциплинам.</p>
+            <a href="#" class="card-link">Посмотреть ресурсы</a>
+        </article>
+    </section>
+
+    <main class="main">
+        <section class="content">
+            <h2>Расписание на пыток</h2>
+            <p>
+               Перед вами — священный свиток отчаяния вашей группы .  
+    Таблица специально сделана широкой, чтобы вы страдали даже на широком мониторе.  
+    А на маленьком экране… ну, вы сами всё увидите
+            </p>
+
+            <table class="schedule">
+                <thead>
+                    <tr>
+                        <th>День</th>
+                        <th>Время</th>
+                        <th>Дисциплина</th>
+                        <th>Аудитория</th>
+                        <th>Главный мучитель</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Понедельник</td>
+                        <td>8:30 – 10:00</td>
+                        <td>Операционные системы</td>
+                        <td>А-301</td>
+                        <td>Гагилев.А.Е.</td> <!-- Легенда -->
+                        
+                    </tr>
+                    <tr>
+                        <td>Понедельник</td>
+                        <td>10:10 – 11:40</td>
+                        <td>обучние по доте2 </td>
+                        <td>Б-215</td>
+                        <td>Петрова О.В.</td>
+                    </tr>
+                    <tr>
+                        <td>Вторник</td>
+                        <td>9:00 – 10:30</td>
+                        <td>Веб-разработка</td>
+                        <td>Лаб-1</td>
+                        <td>Гагилев.А.Е.</td>
+                    </tr>
+                    <tr>
+                        <td>Среда</td>
+                        <td>11:50 – 13:20</td>
+                        <td>Высшая математика</td>
+                        <td>Г-104</td>
+                        <td>Кузнецова Е.П.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Связаться с преисподней</h2>
+            <p>Заполните форму, чтобы отправить вопрос или предложение в преисподнюю.</p>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <label for="name">ФИО</label>
+                    <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович">
+                </div>
+                <div class="form-row">
+                    <label for="group">Группа</label>
+                    <input type="text" id="group" name="group" placeholder="ИСУ-31">
+                </div>
+                <div class="form-row">
+                    <label for="topic">Тема обращения</label>
+                    <select id="topic" name="topic">
+                        <option>Вопрос по расписанию</option>
+                        <option>Проблема с успеваемостью</option>
+                        <option>Организация мероприятий</option>
+                        <option>Другое</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Отправить</button>
+            </form>
+        </section>
+        <aside class="sidebar">
+            <h3>Быстрые ссылки</h3>
+            <ul class="sidebar-list">
+                <li><a href="#">Электронная библиотека</a></li>
+                <li><a href="#">Система дистанционного обучения</a></li>
+                <li><a href="#">Расписание экзаменов</a></li>
+                <li><a href="#">Стипендии и гранты</a></li>
+            </ul>
+
+            <h3>Ближайшие события</h3>
+            <ul class="sidebar-events">
+                <li><strong>20.11</strong> – Хакатон по веб-разработке</li>
+                <li><strong>25.11</strong> – Лекция по ИИ</li>
+                <li><strong>30.11</strong> – День открытых дверей</li>
+            </ul>
+        </aside>
+    </main>
+    <section class="grid-hell">
+    <h2>Галерея Разрушенной Психики</h2>
+    <p>Посмотрите на эти прекрасные карточки, которые сломают вашу вёрстку быстрее, чем дедлайн по курсовой.</p>
+
+    <div class="grid-container">
+        <div class="grid-item">Карточка 1: Великая боль</div>
+        <div class="grid-item">Карточка 2: Непонимание</div>
+        <div class="grid-item">Карточка 3: Паника</div>
+        <div class="grid-item">Карточка 4: Отчаяние</div>
+        <div class="grid-item">Карточка 5: Сессия близко</div>
+        <div class="grid-item">Карточка 6: Пересдача</div>
+        <div class="grid-item">Карточка 7: Слёзы</div>
+        <div class="grid-item">Карточка 8: Я устал…</div>
+    </div>
+</section>
+
+    <footer class="footer">
+        <div> Учебный макет для практики адаптивной вёрстки.</div>
+        <div>Контакты:</div>
+    </footer>
+</div>
+</body>
+</html>
